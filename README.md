@@ -1,11 +1,12 @@
-# Task 15 – JDBC Transaction Management
+# Task 19 – Library Management with List, Set, Map, and JDBC
 
-Run `BankTransfer` to transfer money between two accounts. It validates both
-accounts, checks available balance, disables auto-commit, locks account rows,
-commits on success, and rolls back when any transfer step fails.
+Run `Main`. `LibraryService` keeps an `ArrayList<Book>`, a `HashSet<String>` of
+unique authors, and a `HashMap<Integer, Book>` lookup index. It supports author
+filtering and insert, availability update, and delete operations. Each successful
+database change is reflected in the collections.
 
-Expected table: `accounts(account_number, balance)`, in database `bank_db`.
+Expected table: `books(book_id, title, author, available)`. The `available` column
+should be a MySQL `BOOLEAN`/`TINYINT`.
 
-Set `BANK_DB_URL` to a JDBC URL that connects to `bank_db`, and set
-`BANK_DB_USER` and `BANK_DB_PASSWORD`. Add your database's JDBC driver to the
-classpath when compiling/running.
+Set `DB_URL`, `DB_USER`, and `DB_PASSWORD`; include the MySQL JDBC driver on the
+classpath. Compile the Java files in this folder together and run `Main`.
