@@ -9,7 +9,7 @@ public final class DBConnection {
     public static Connection getConnection() throws SQLException {
         String url = System.getenv("DB_URL");
         if (url == null || url.isBlank()) {
-            throw new SQLException("Set DB_URL to the JDBC connection URL.");
+            throw new SQLException("Set DB_URL to the training_institute_db JDBC URL.");
         }
         return DriverManager.getConnection(url,
                 System.getenv().getOrDefault("DB_USER", ""),

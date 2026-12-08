@@ -1,36 +1,41 @@
-import java.math.BigDecimal;
-
 public class Student {
     private final int studentId;
-    private final String name;
+    private final String studentName;
+    private final String email;
+    private final String phone;
     private final String department;
-    private final BigDecimal marks;
 
-    public Student(int studentId, String name, String department, BigDecimal marks) {
+    public Student(int studentId, String studentName, String email, String phone, String department) {
         this.studentId = studentId;
-        this.name = name;
+        this.studentName = studentName;
+        this.email = email;
+        this.phone = phone;
         this.department = department;
-        this.marks = marks;
     }
 
     public int getStudentId() {
         return studentId;
     }
 
-    public String getName() {
-        return name;
+    public String getStudentName() {
+        return studentName;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public String getPhone() {
+        return phone;
     }
 
     public String getDepartment() {
         return department;
     }
 
-    public BigDecimal getMarks() {
-        return marks;
-    }
-
     @Override
     public String toString() {
-        return studentId + " | " + name + " | " + department + " | marks: " + marks;
+        return studentId + " | " + studentName + " | " + email + " | " + phone + " | "
+                + department;
     }
 }
